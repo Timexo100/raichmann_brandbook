@@ -1,0 +1,306 @@
+{
+  "source": "RAICHMANN Design System v0.1 · AS IS desktop light",
+  "colors": {
+    "Brand/Yellow": {
+      "hex": "#FDE609",
+      "semantic": "brand/accent"
+    },
+    "Neutral/Ink": {
+      "hex": "#222228",
+      "semantic": "text/primary"
+    },
+    "Neutral/Deep": {
+      "hex": "#010303",
+      "semantic": "text/brand-deep"
+    },
+    "Neutral/Body": {
+      "hex": "#555558",
+      "semantic": "text/body"
+    },
+    "Neutral/Secondary": {
+      "hex": "#8D8D8D",
+      "semantic": "text/secondary"
+    },
+    "Neutral/White": {
+      "hex": "#FFFFFF",
+      "semantic": "background/page"
+    },
+    "Neutral/Subtle": {
+      "hex": "#F8F8FC",
+      "semantic": "background/subtle"
+    },
+    "Neutral/Selected": {
+      "hex": "#F3F4F7",
+      "semantic": "background/selected"
+    },
+    "Neutral/Control": {
+      "hex": "#EFF0F2",
+      "semantic": "background/control"
+    },
+    "Neutral/Border": {
+      "hex": "#EBECEF",
+      "semantic": "border/default"
+    },
+    "Neutral/Input Border": {
+      "hex": "#D7D8DA",
+      "semantic": "border/input"
+    },
+    "Neutral/Selector Border": {
+      "hex": "#D6D9DF",
+      "semantic": "border/selector"
+    },
+    "Neutral/Icon": {
+      "hex": "#B8B8B9",
+      "semantic": "icon/muted"
+    },
+    "Neutral/Brand Chip": {
+      "hex": "#F2F1F5",
+      "semantic": "chip/brand"
+    },
+    "Status/Hit": {
+      "hex": "#FF7455",
+      "semantic": "badge/hit"
+    },
+    "Status/Recommend": {
+      "hex": "#A56FFD",
+      "semantic": "badge/recommend"
+    },
+    "Status/New": {
+      "hex": "#32CB41",
+      "semantic": "badge/new"
+    },
+    "Status/Rating": {
+      "hex": "#E5AC1A",
+      "semantic": "rating/star"
+    },
+    "CSS only/Sticker Red": {
+      "hex": "#FF4F64",
+      "semantic": null
+    },
+    "CSS only/Sticker Green": {
+      "hex": "#0CBC3D",
+      "semantic": null
+    },
+    "CSS only/Sticker Yellow": {
+      "hex": "#FFECA8",
+      "semantic": null
+    },
+    "CSS only/Sticker Pale Green": {
+      "hex": "#DEF6E0",
+      "semantic": null
+    },
+    "CSS only/Compatible BG": {
+      "hex": "#F6F7F9",
+      "semantic": null
+    },
+    "CSS only/Compatible Border": {
+      "hex": "#DDE2E9",
+      "semantic": null
+    },
+    "CSS only/Editorial Blue": {
+      "hex": "#2563EB",
+      "semantic": null
+    },
+    "CSS only/Editorial Blue 2": {
+      "hex": "#0078FF",
+      "semantic": null
+    },
+    "CSS only/Dark BG": {
+      "hex": "#222228",
+      "semantic": null
+    },
+    "CSS only/Dark Card": {
+      "hex": "#2A2A31",
+      "semantic": null
+    },
+    "CSS only/Dark Primary": {
+      "hex": "#FFFFFF",
+      "semantic": null
+    },
+    "CSS only/Dark Body": {
+      "hex": "#D1D1D7",
+      "semantic": null
+    },
+    "CSS only/Dark Secondary": {
+      "hex": "#A1A1A7",
+      "semantic": null
+    },
+    "CSS only/Dark Border": {
+      "hex": "#3F3F45",
+      "semantic": null
+    },
+    "CSS only/Dark Input": {
+      "hex": "#505056",
+      "semantic": null
+    },
+    "CSS only/Dark Icon": {
+      "hex": "#696B70",
+      "semantic": null
+    },
+    "CSS only/Dark Selected": {
+      "hex": "#38383F",
+      "semantic": null
+    },
+    "Evidence/Footer (approx)": {
+      "hex": "#222229",
+      "semantic": null
+    }
+  },
+  "typography": {
+    "Heading/H1": {
+      "size": 36.0,
+      "lineHeight": 44.0,
+      "weight": 700
+    },
+    "Heading/H2": {
+      "size": 28.0,
+      "lineHeight": 36.0,
+      "weight": 700
+    },
+    "Heading/H3": {
+      "size": 24.0,
+      "lineHeight": 32.0,
+      "weight": 700
+    },
+    "Heading/H4": {
+      "size": 20.0,
+      "lineHeight": 28.0,
+      "weight": 600
+    },
+    "Heading/H5": {
+      "size": 18.0,
+      "lineHeight": 26.0,
+      "weight": 600
+    },
+    "Body/Default": {
+      "size": 16.0,
+      "lineHeight": 24.0,
+      "weight": 400
+    },
+    "Body/Small": {
+      "size": 15.0,
+      "lineHeight": 22.0,
+      "weight": 400
+    },
+    "Body/Caption": {
+      "size": 14.0,
+      "lineHeight": 20.0,
+      "weight": 400
+    },
+    "Body/Meta": {
+      "size": 13.0,
+      "lineHeight": 18.0,
+      "weight": 400
+    },
+    "Body/Micro": {
+      "size": 12.0,
+      "lineHeight": 16.0,
+      "weight": 400
+    },
+    "Custom/Hero": {
+      "size": 36.0,
+      "lineHeight": 43.2,
+      "weight": 600
+    },
+    "Custom/Panel": {
+      "size": 24.0,
+      "lineHeight": 28.8,
+      "weight": 600
+    },
+    "Custom/Support heading": {
+      "size": 32.0,
+      "lineHeight": 38.08,
+      "weight": 600
+    },
+    "Custom/Support body": {
+      "size": 18.0,
+      "lineHeight": 25.2,
+      "weight": 300
+    },
+    "Control/XS": {
+      "size": 13.0,
+      "lineHeight": 18.0,
+      "weight": 500
+    },
+    "Control/SM": {
+      "size": 14.0,
+      "lineHeight": 20.0,
+      "weight": 500
+    },
+    "Control/Default": {
+      "size": 15.0,
+      "lineHeight": 22.0,
+      "weight": 500
+    },
+    "Control/ELG": {
+      "size": 16.0,
+      "lineHeight": 24.0,
+      "weight": 500
+    },
+    "Control/Input": {
+      "size": 15.0,
+      "lineHeight": 22.05,
+      "weight": 400
+    }
+  },
+  "spacing": [
+    4,
+    6,
+    8,
+    10,
+    12,
+    16,
+    20,
+    24,
+    28,
+    30,
+    32,
+    40,
+    60,
+    70,
+    80
+  ],
+  "radii": [
+    8,
+    10,
+    14,
+    16,
+    20,
+    24,
+    29
+  ],
+  "buttons": {
+    "XS": {
+      "height": 30,
+      "size": 13,
+      "paddingX": 12
+    },
+    "SM": {
+      "height": 36,
+      "size": 14,
+      "paddingX": 16
+    },
+    "Default": {
+      "height": 38,
+      "size": 15,
+      "paddingX": 16
+    },
+    "LG": {
+      "height": 44,
+      "size": 15,
+      "paddingX": 20
+    },
+    "ELG": {
+      "height": 52,
+      "size": 16,
+      "paddingX": 24
+    }
+  },
+  "layout": {
+    "contentApprox": 1464,
+    "sidebarApprox": 264,
+    "gapApprox": 20,
+    "selectionPanelRadius": 29
+  },
+  "note": "Layout dimensions are desktop screenshot estimates; responsive adaptation is not an additional brand specification."
+}
